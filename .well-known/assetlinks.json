@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rishant.studenthub",
+      "sha256_cert_fingerprints": [
+        "F4:BB:52:DF:54:50:EE:EE:E8:32:59:5C:F9:AC:74:FB:06:89:69:0C:8B:1F:65:BE:85:33:E6:68:2E:AA:90:D3"
+      ]
+    }
+  }
+]
