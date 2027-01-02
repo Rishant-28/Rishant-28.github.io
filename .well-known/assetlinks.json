@@ -5,9 +5,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.rishant.studenthub",
+      "package_name": "io.github.rishant_28.twa",
       "sha256_cert_fingerprints": [
-        "F4:BB:52:DF:54:50:EE:EE:E8:32:59:5C:F9:AC:74:FB:06:89:69:0C:8B:1F:65:BE:85:33:E6:68:2E:AA:90:D3"
+        "CD:90:C1:53:87:F7:36:8F:29:2E:6F:E9:C0:D3:F3:9A:AF:A5:9A:CE:A0:46:BA:FF:02:0E:73:C1:75:F7:C9:AD"
       ]
     }
   }
